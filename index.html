@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contaminación en zonas turísticas — Tacna</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f4fff4;--card:#ffffff;--accent:#6ecf7a;--muted:#7a9a7a;--glass:rgba(255,255,255,0.6)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:linear-gradient(180deg,#f4fff4 0%, #e9ffe9 100%);color:#2e4a2e;line-height:1.45;text-align:justify}
+    .container{max-width:1100px;margin:40px auto;padding:32px;display:flex;flex-direction:column;gap:32px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{background:linear-gradient(90deg,var(--accent),#ef4444);width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#2e4a2e}
+    h1{font-size:1.8rem;margin:0 0 16px 0;line-height:1.2;text-align:left}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:32px;margin-top:0}
+    .card{background:var(--card);border-radius:16px;padding:24px;box-shadow:0 4px 14px rgba(0,0,0,0.08);backdrop-filter:blur(4px);display:flex;flex-direction:column;gap:16px}
+
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{flex:1;min-width:120px;padding:12px;border-radius:10px;background:var(--glass);}
+    .stat strong{display:block;font-size:1.2rem}
+    .section-title{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:8px
+
+    .list-samples{display:grid;gap:12px}
+    .sample{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:12px;height:12px;border-radius:3px;margin-top:6px}
+
+    footer{color:var(--muted);font-size:0.9rem;margin-top:18px}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.container{padding:16px}.card{padding:14px}}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#ef4444);color:#2e4a2e;font-weight:700;text-decoration:none}
+    .muted{color:var(--muted)}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    table td,table th{padding:8px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">TAC</div>
+      <div>
+        <h1>Contaminación en zonas turísticas — Tacna</h1>
+        <p class="lead">Un sitio informativo y práctico con datos, ejemplos y acciones para turistas y autoridades.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title"><h2{margin:0 0 14px 0;line-height:1.25;text-align:left} style="margin:0">Resumen</h2><span class="muted">Estado y riesgos</span></div>
+          <p class="muted">Tacna enfrenta problemas de residuos sólidos en sus playas, presión sobre el recurso hídrico y episodios locales de mala calidad del aire ligados a fuentes industriales, festejos y tránsito. Estas afectaciones comprometen la experiencia turística, la biodiversidad costera y la salud pública.</p>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <div class="section-title"><h2 style="margin:0">Ejemplos sólidos (estudios y observaciones)</h2><span class="muted">Casos reales en playas y residuos</span></div>
+
+          <div class="list-samples">
+            <div class="sample">
+              <div style="flex:1">
+                <strong>Composición de desechos en playas (estudio reciente)</strong>
+                <div class="muted">En un muestreo de playas de Tacna, el plástico representó ~54.2% de los desechos detectados; papel 26.1% y metal 10.3% (muestreo estandarizado por 100 m²).</div>
+              </div>
+              <div class="dot" style="background:#f97316"></div>
+            </div>
+
+            <div class="sample">
+              <div style="flex:1">
+                <strong>Generación de residuos en la ciudad</strong>
+                <div class="muted">Reportes oficiales han estimado que Tacna genera en torno a 200–250 toneladas de residuos sólidos diarios (cifra institucional reportada en años recientes).</div>
+              </div>
+              <div class="dot" style="background:#ef4444"></div>
+            </div>
+
+            <div class="sample">
+              <div style="flex:1">
+                <strong>Calidad del agua y monitoreo</strong>
+                <div class="muted">Sistemas regionales de información (SINIA / ANA) ofrecen reportes de calidad hídrica y mapas de vigilancia; algunas cuencas muestran alteraciones por descargas y usos urbanos.</div>
+              </div>
+              <div class="dot" style="background:#06b6d4"></div>
+            </div>
+
+          </div>
+
+          <p class="muted" style="margin-top:12px">Estos hallazgos combinan estudios académicos y datos públicos para ofrecer una fotografía reproducible: playas con predominio de residuos plásticos, presión de residuos urbanos y vigilancia oficial sobre agua y aire.</p>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <div class="section-title"><h2 style="margin:0">Qué significa para el turista</h2><span class="muted">Consejos prácticos</span></div>
+          <ul class="muted">
+            <li>No dejar residuos: lleva tu bolsa para basura y reutilizables.</li>
+            <li>Evitar encender fuegos o dejar colillas; la mayoría de residuos pequeños son plásticos y colillas.</li>
+            <li>Antes de bañarte en zonas costeras, consulta avisos locales sobre calidad del agua.</li>
+            <li>Prefiere operadores turísticos certificados que gestionen residuos correctamente.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <div class="section-title"><h2 style="margin:0">Fuentes y datos (selección)</h2><span class="muted">Estudios y organismos</span></div>
+          <table>
+            <thead>
+              <tr><th>Fuente</th><th>Qué aporta</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Estudio sobre playas (muestreo de desechos)</td><td>Composición de residuos por categoría (p. ej. plástico 54.18%).</td></tr>
+              <tr><td>MINAM / SINIA</td><td>Dashboards y anuario con estadísticas de residuos, calidad de agua y seguimiento ambiental.</td></tr>
+              <tr><td>ANA</td><td>Informes de calidad de recursos hídricos en cuencas locales.</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><h3{margin:0 0 12px 0;line-height:1.25;text-align:left} style="margin:0">Datos rápidos</h3><span class="muted">Números para recordar</span></div>
+          <div class="stats" style="margin-top:12px">
+            <div class="stat"><span class="muted">Plástico en playas</span><strong>~54.2%</strong></div>
+            <div class="stat"><span class="muted">Papel en playas</span><strong>~26.1%</strong></div>
+            <div class="stat"><span class="muted">Residuos diarios (ciudad)</span><strong>~230 t/d</strong></div>
+          </div>
+
+          <div style="margin-top:14px">
+            <canvas id="pieChart" width="320" height="260"></canvas>
+          </div>
+
+          <div style="margin-top:12px" class="actions">
+            <a class="btn" href="#" onclick="window.print();return false">Imprimir resumen</a>
+            <a class="btn" style="background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.06)" href="#data">Ver datos</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h3 style="margin:0">Actúa</h3><span class="muted">Acciones locales</span></div>
+          <ol class="muted" style="margin-top:8px;padding-left:16px">
+            <li>Participa en limpiezas comunitarias organizadas (consulta la municipalidad).</li>
+            <li>Reporta vertidos y desechos peligrosos a autoridades (MINAM / Municipalidad).</li>
+            <li>Apoya negocios que reduzcan plástico de un solo uso.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="card" style="margin-top:18px">
+      <div id="data">
+        <strong>Notas:</strong>
+        <p class="muted">Los porcentajes y cifras provienen de estudios regionales y reportes oficiales; para decisiones de salud o regulación consulta directamente las fuentes oficiales y reportes locales (MINAM, ANA, SENAMHI, oficinas municipales).</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Datos tomados de estudios y reportes públicos (resumen para visualización)
+    const pieData = {
+      labels: ['Plástico','Papel','Metal','Vidrio','Otros'],
+      datasets: [{
+        data: [54.18,26.10,10.25,5,4.47],
+        hoverOffset: 6
+      }]
+    };
+
+    const ctx = document.getElementById('pieChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'pie',
+      data: pieData,
+      options: {plugins:{legend:{labels:{color:'#cbd5e1'}}}}
+    });
+  </script>
+</body>
+</html>
